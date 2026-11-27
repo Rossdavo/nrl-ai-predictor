@@ -1,0 +1,38 @@
+name: Collect NRL Draw
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect-draw:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests
+
+      - name: Download and validate NRL draw
+        run: python collect_nrl_draw.py
+
+      - name: Commit validated draw
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/2027/nrl_draw.csv
+          if git diff --cached --quiet; then
+            echo "No changes to NRL draw"
+          else
+            git commit -m "Update 2027 NRL draw"
+            git push
+          fi
