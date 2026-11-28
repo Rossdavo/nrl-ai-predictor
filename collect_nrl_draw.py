@@ -11,6 +11,7 @@ import requests
 
 YEAR = 2027
 URL = f'https://fixturedownload.com/download/csv/nrl-{YEAR}'
+JSON_URL = f"https://fixturedownload.com/view/json/nrl-{YEAR}"
 OUTPUT = Path(__file__).resolve().parent / 'data' / str(YEAR) / 'nrl_draw.csv'
 COLUMNS = ['Match Number', 'Round Number', 'Date', 'Location', 'Home Team', 'Away Team', 'Result']
 TEAMS = set('Bears|Broncos|Bulldogs|Cowboys|Dolphins|Dragons|Eels|Knights|Panthers|Rabbitohs|Raiders|Roosters|Sea Eagles|Sharks|Storm|Titans|Warriors|Wests Tigers'.split('|'))
@@ -49,6 +50,44 @@ def validate(raw):
     print('Validated: 216 fixtures, 18 teams, 27 rounds, 24 games per team.')
 
 
+def json_to_csv(data):
+    if not isinstance(data, list):
+        raise ValueError('Expected a JSON array of fixtures')
+    buffer = io.StringIO(newline='')
+    writer = csv.DictWriter(buffer, fieldnames=COLUMNS)
+    writer.writeheader()
+    for item in data:
+        kickoff = datetime.fromisoformat(item['DateUtc'].replace('Z', '+00:00'))
+        if kickoff.tzinfo is None:
+            kickoff = kickoff.replace(tzinfo=timezone.utc)
+        home_score, away_score = item.get('HomeTeamScore'), item.get('AwayTeamScore')
+        result = '' if home_score is None or away_score is None else f'{home_score} - {away_score}'
+        writer.writerow(dict(zip(COLUMNS, [item['MatchNumber'], item['RoundNumber'],
+            kickoff.astimezone(timezone.utc).strftime('%d/%m/%Y %H:%M'),
+            item['Location'], item['HomeTeam'], item['AwayTeam'], result])))
+    return buffer.getvalue().encode('utf-8')
+
+
+def download_draw():
+    errors = []
+    for url, is_json in [(URL, False), (JSON_URL, True)]:
+        try:
+            response = requests.get(url, timeout=45, headers={'User-Agent': 'Mozilla/5.0',
+                'Accept': 'application/json' if is_json else 'text/csv'})
+            print(f'Source: {response.url}; HTTP {response.status_code}; '
+                  f'Content-Type: {response.headers.get("Content-Type")}')
+            response.raise_for_status()
+            if response.content.lstrip().startswith(b'<'):
+                raise ValueError('Received HTML instead of fixture data')
+            raw = json_to_csv(response.json()) if is_json else response.content
+            validate(raw)
+            return raw
+        except (requests.RequestException, ValueError, KeyError, TypeError, AttributeError) as exc:
+            errors.append(f'{url}: {exc}')
+            print(f'Source failed: {errors[-1]}')
+    raise SystemExit('Both sources failed. Existing draw unchanged. Use --input with a downloaded CSV.')
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--input', type=Path, help='Validate a local source CSV instead of downloading')
@@ -57,9 +96,7 @@ def main():
     if args.input:
         raw = args.input.read_bytes()
     else:
-        response = requests.get(URL, timeout=45, headers={'User-Agent': 'Mozilla/5.0'})
-        response.raise_for_status()
-        raw = response.content
+        raw = download_draw()
     validate(raw)
     if args.check_only:
         return
