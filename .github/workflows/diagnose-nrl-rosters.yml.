@@ -1,6 +1,4 @@
-
 name: Diagnose NRL Rosters
-
 on:
   workflow_dispatch:
 
