@@ -1,27 +1,520 @@
 season,team,player,primary_position,roster_status
-2027,Perth Bears,Mason Barber,,contracted
-2027,Perth Bears,Jack Cole,,contracted
-2027,Perth Bears,Josh Curran,,contracted
-2027,Perth Bears,Iszac Fa'asuamaleaui,,contracted
-2027,Perth Bears,Mavrik Geyer,,contracted
-2027,Perth Bears,Liam Henry,,contracted
-2027,Perth Bears,Corey Horsburgh,,contracted
-2027,Perth Bears,Kit Laulilii,,contracted
-2027,Perth Bears,Luke Laulilii,,contracted
-2027,Perth Bears,James McDonnell,,contracted
-2027,Perth Bears,Nick Meaney,,contracted
-2027,Perth Bears,Harry Newman,,contracted
-2027,Perth Bears,Mikolaj Oledzki,,contracted
-2027,Perth Bears,Niwhai Puru,,contracted
-2027,Perth Bears,Sean Russell,,contracted
-2027,Perth Bears,Toby Sexton,,contracted
-2027,Perth Bears,Gehamat Shibasaki,,contracted
-2027,Perth Bears,Luke Smith,,contracted
-2027,Perth Bears,Morgan Smithies,,contracted
-2027,Perth Bears,Tyson Smoothy,,contracted
-2027,Perth Bears,Scott Sorensen,,contracted
-2027,Perth Bears,Jonathan Sua,,contracted
-2027,Perth Bears,Siosifa Talakai,,contracted
+2027,Broncos,Antonio Verhoeven,,contracted
+2027,Broncos,Aublix Tawha,,contracted
+2027,Broncos,Ben Hunt,,contracted
+2027,Broncos,Ben Talty,,contracted
+2027,Broncos,Billy Walters,,contracted
+2027,Broncos,Blake Mozer,,contracted
+2027,Broncos,Brendan Piakura,,contracted
+2027,Broncos,Cameron Bukowski,,contracted
+2027,Broncos,Cory Paix,,contracted
+2027,Broncos,Dane Gagai,,contracted
+2027,Broncos,Deine Mariner,,contracted
+2027,Broncos,Ezra Mam,,contracted
+2027,Broncos,Hayze Perham,,contracted
+2027,Broncos,Jonah Pezet,,contracted
+2027,Broncos,Jordan Riki,,contracted
+2027,Broncos,Josiah Karapani,,contracted
+2027,Broncos,Kotoni Staggs,,contracted
+2027,Broncos,Mitch Barnett,,contracted
+2027,Broncos,Patrick Carrigan,,contracted
+2027,Broncos,Phillip Coates,,contracted
+2027,Broncos,Preston Riki,,contracted
+2027,Broncos,Reece Walsh,,contracted
+2027,Broncos,Shawn Blore,,contracted
+2027,Broncos,Tom Duffy,,contracted
+2027,Broncos,Va'a Semu,,contracted
+2027,Broncos,Wilson De Courcey,,contracted
+2027,Broncos,Xavier Willison,,contracted
+2027,Broncos,Richard Penisini,,development
+2027,Bulldogs,Alekolasimi Jones,,contracted
+2027,Bulldogs,Bailey Hayward,,contracted
+2027,Bulldogs,Connor Tracey,,contracted
+2027,Bulldogs,Connor Votano,,contracted
+2027,Bulldogs,Enari Tuala,,contracted
+2027,Bulldogs,Finau Latu,,contracted
+2027,Bulldogs,Freddy Lussick,,contracted
+2027,Bulldogs,Gordon Chan Kum Tong,,contracted
+2027,Bulldogs,Harry Hayes,,contracted
+2027,Bulldogs,Jack Underhill,,contracted
+2027,Bulldogs,Jacob Kiraz,,contracted
+2027,Bulldogs,Jacob Preston,,contracted
+2027,Bulldogs,Jaeman Salmon,,contracted
+2027,Bulldogs,Jaxson Allen,,contracted
+2027,Bulldogs,Jeral Skelton,,contracted
+2027,Bulldogs,Jesse McLean,,contracted
+2027,Bulldogs,Jethro Rinakama,,contracted
+2027,Bulldogs,Lachlan Galvin,,contracted
+2027,Bulldogs,Leo Thompson,,contracted
+2027,Bulldogs,Logan Spinks,,contracted
+2027,Bulldogs,Matt Burton,,contracted
+2027,Bulldogs,Max King,,contracted
+2027,Bulldogs,Mitchell Woods,,contracted
+2027,Bulldogs,Sitili Tupouniua,,contracted
+2027,Bulldogs,Sosaia Alatini,,contracted
+2027,Bulldogs,Stephen Crichton,,contracted
+2027,Bulldogs,Viliame Kikau,,contracted
+2027,Bulldogs,Alex Conti,,development
+2027,Bulldogs,Jed Reardon,,development
+2027,Bulldogs,Kaawyn Patterson,,development
+2027,Cowboys,Braidon Burns,,contracted
+2027,Cowboys,Coen Hess,,contracted
+2027,Cowboys,Ethan King,,contracted
+2027,Cowboys,Griffin Neame,,contracted
+2027,Cowboys,Heilum Luki,,contracted
+2027,Cowboys,Jake Clifford,,contracted
+2027,Cowboys,James Walsh,,contracted
+2027,Cowboys,Jason Taumalolo,,contracted
+2027,Cowboys,Jaxon Purdue,,contracted
+2027,Cowboys,Jeremiah Nanai,,contracted
+2027,Cowboys,Jesse Ramien,,contracted
+2027,Cowboys,Joe Chan,,contracted
+2027,Cowboys,Kaiden Lahrs,,contracted
+2027,Cowboys,Liam Sutton,,contracted
+2027,Cowboys,Mason Kira,,contracted
+2027,Cowboys,Reed Mahoney,,contracted
+2027,Cowboys,Reuben Cotter,,contracted
+2027,Cowboys,Robert Derby,,contracted
+2027,Cowboys,Ronald Philitoga,,contracted
+2027,Cowboys,Sione Katoa,,contracted
+2027,Cowboys,Soni Luke,,contracted
+2027,Cowboys,Thomas Mikaele,,contracted
+2027,Cowboys,Tom Chester,,contracted
+2027,Cowboys,Tom Dearden,,contracted
+2027,Cowboys,Zac Laybutt,,contracted
+2027,Cowboys,Archie Mesritz,,development
+2027,Cowboys,Fanafou Seve,,development
+2027,Cowboys,Jake Elliott,,development
+2027,Cowboys,Leeroy Weatherall,,development
+2027,Cowboys,Matthew Watts,,development
+2027,Cowboys,Xavier Kerrisk,,development
+2027,Dolphins,Brad Schneider,,contracted
+2027,Dolphins,Brian Pouniu,,contracted
+2027,Dolphins,Connelly Lemuelu,,contracted
+2027,Dolphins,Elijah Rasmussen,,contracted
+2027,Dolphins,Felise Kaufusi,,contracted
+2027,Dolphins,Francis Molo,,contracted
+2027,Dolphins,George Williams,,contracted
+2027,Dolphins,Hamiso Tabuai-Fidow,,contracted
+2027,Dolphins,Herbie Farnworth,,contracted
+2027,Dolphins,Isaiya Katoa,,contracted
+2027,Dolphins,Jack Bostock,,contracted
+2027,Dolphins,Jeremy Marshall-King,,contracted
+2027,Dolphins,John Fineanganofo,,contracted
+2027,Dolphins,Kain Anderson,,contracted
+2027,Dolphins,Kilarney Lavender,,contracted
+2027,Dolphins,Kulikefu Finefeuiaki,,contracted
+2027,Dolphins,Kurt Donoghoe,,contracted
+2027,Dolphins,Lewis Symonds,,contracted
+2027,Dolphins,LJ Nonu,,contracted
+2027,Dolphins,Max Plath,,contracted
+2027,Dolphins,Morgan Knowles,,contracted
+2027,Dolphins,Sebastian Su'a,,contracted
+2027,Dolphins,Selwyn Cobbo,,contracted
+2027,Dolphins,Tevita Naufahu,,contracted
+2027,Dolphins,Tom Flegler,,contracted
+2027,Dolphins,Tom Gilbert,,contracted
+2027,Dolphins,Trai Fuller,,contracted
+2027,Dolphins,Zac Garton,,contracted
+2027,Dolphins,Tyreece Tait,,development
+2027,Dragons,Clint Gutherson,,contracted
+2027,Dragons,Connor Muhleisen,,contracted
+2027,Dragons,Connor Watson,,contracted
+2027,Dragons,Cyrus Stanley-Traill,,contracted
+2027,Dragons,Daniel Atkinson,,contracted
+2027,Dragons,David Fale,,contracted
+2027,Dragons,Dylan Egan,,contracted
+2027,Dragons,Hamish Stewart,,contracted
+2027,Dragons,Hayden Buchanan,,contracted
+2027,Dragons,Jacob Halangahu,,contracted
+2027,Dragons,Jacob Liddle,,contracted
+2027,Dragons,Jacob Webster,,contracted
+2027,Dragons,Kade Reed,,contracted
+2027,Dragons,Keaon Koloamatangi,,contracted
+2027,Dragons,Kodi Nikorima,,contracted
+2027,Dragons,Kyle Flanagan,,contracted
+2027,Dragons,Loko Pasifiki Tonga,,contracted
+2027,Dragons,Luke Metcalf,,contracted
+2027,Dragons,Lyhkan King-Togia,,contracted
+2027,Dragons,Moses Suli,,contracted
+2027,Dragons,Nick Tsougranis,,contracted
+2027,Dragons,Phillip Sami,,contracted
+2027,Dragons,Ryan Couchman,,contracted
+2027,Dragons,Scott Drinkwater,,contracted
+2027,Dragons,Setu Tu,,contracted
+2027,Dragons,Toby Couchman,,contracted
+2027,Dragons,Valentine Holmes,,contracted
+2027,Eels,Araz Nanva,,contracted
+2027,Eels,Bailey Simonsson,,contracted
+2027,Eels,Brian Kelly,,contracted
+2027,Eels,Charlie Guymer,,contracted
+2027,Eels,Christopher Petrus,,contracted
+2027,Eels,Harrison Edwards,,contracted
+2027,Eels,Isaiah Iongi,,contracted
+2027,Eels,J'maine Hopgood,,contracted
+2027,Eels,Jack Williams,,contracted
+2027,Eels,Jarome Luai,,contracted
+2027,Eels,Jaydn Su'A,,contracted
+2027,Eels,Jezaiah Funa-Iuta,,contracted
+2027,Eels,Joash Papalii,,contracted
+2027,Eels,Jordan Samrani,,contracted
+2027,Eels,Junior Paulo,,contracted
+2027,Eels,Kitione Kautoga,,contracted
+2027,Eels,Luca Moretti,,contracted
+2027,Eels,Matt Doorey,,contracted
+2027,Eels,Mitchell Moses,,contracted
+2027,Eels,Ronald Volkman,,contracted
+2027,Eels,Ryda Talagi,,contracted
+2027,Eels,Ryley Smith,,contracted
+2027,Eels,Sam Tuivaiti,,contracted
+2027,Eels,Saxon Pryke,,contracted
+2027,Eels,Spencer Leniu,,contracted
+2027,Eels,Tallyn Da Silva,,contracted
+2027,Eels,Teancum Brown,,contracted
+2027,Eels,Will Penisini,,contracted
+2027,Eels,William Latu,,contracted
+2027,Eels,Lorenzo Talataina,,development
+2027,Knights,Asu Kepaoa,,contracted
+2027,Knights,Bradman Best,,contracted
+2027,Knights,Cody Hopwood,,contracted
+2027,Knights,Dominic Young,,contracted
+2027,Knights,Dylan Brown,,contracted
+2027,Knights,Dylan Lucas,,contracted
+2027,Knights,Elijah Salesa-Leaumoana,,contracted
+2027,Knights,Fletcher Hunt,,contracted
+2027,Knights,Fletcher Sharpe,,contracted
+2027,Knights,Francis Manuleleua,,contracted
+2027,Knights,Greg Marzhew,,contracted
+2027,Knights,Harrison Graham,,contracted
+2027,Knights,Jacob Saifiti,,contracted
+2027,Knights,Jermaine McEwen,,contracted
+2027,Knights,Kalyn Ponga,,contracted
+2027,Knights,Lachlan Crouch,,contracted
+2027,Knights,Marata Niukore,,contracted
+2027,Knights,Mat Croker,,contracted
+2027,Knights,Matt Arthur,,contracted
+2027,Knights,Matthew Hunter,,contracted
+2027,Knights,Pasami Saulo,,contracted
+2027,Knights,Peter Hola,,contracted
+2027,Knights,Phoenix Crossland,,contracted
+2027,Knights,Sandon Smith,,contracted
+2027,Knights,Thomas Cant,,contracted
+2027,Knights,Trey Mooney,,contracted
+2027,Knights,Wil Sullivan,,contracted
+2027,Panthers,Billy Phillips,,contracted
+2027,Panthers,Billy Scott,,contracted
+2027,Panthers,Blaize Talagi,,contracted
+2027,Panthers,Brian To'o,,contracted
+2027,Panthers,Casey McLean,,contracted
+2027,Panthers,Dylan Edwards,,contracted
+2027,Panthers,Isaah Yeo,,contracted
+2027,Panthers,Isaiah Papali'i,,contracted
+2027,Panthers,Izack Tago,,contracted
+2027,Panthers,Jack Cogger,,contracted
+2027,Panthers,Jaxen Edgar,,contracted
+2027,Panthers,Jett Cleary,,contracted
+2027,Panthers,Kalani Leuluai-Going,,contracted
+2027,Panthers,Liam Le Blanc,,contracted
+2027,Panthers,Liam Martin,,contracted
+2027,Panthers,Lindsay Smith,,contracted
+2027,Panthers,Luke Garner,,contracted
+2027,Panthers,Luron Patea,,contracted
+2027,Panthers,Mitch Kenny,,contracted
+2027,Panthers,Moses Leota,,contracted
+2027,Panthers,Nathan Cleary,,contracted
+2027,Panthers,Patrick Moimoi,,contracted
+2027,Panthers,Paul Alamoti,,contracted
+2027,Panthers,Sione Fonua,,contracted
+2027,Panthers,Thomas Jenkins,,contracted
+2027,Panthers,Tom Ale,,contracted
+2027,Panthers,Zakauri Clarke,,contracted
 2027,Perth Bears,Apa Twidle,,contracted
+2027,Perth Bears,Blake Wilson,,contracted
 2027,Perth Bears,Chris Vea'ila,,contracted
+2027,Perth Bears,Corey Horsburgh,,contracted
+2027,Perth Bears,Gehamat Shibasaki,,contracted
+2027,Perth Bears,Harry Newman,,contracted
+2027,Perth Bears,Iszac Fa'asuamaleaui,,contracted
+2027,Perth Bears,Jack Cole,,contracted
+2027,Perth Bears,James McDonnell,,contracted
+2027,Perth Bears,Jonathan Sua,,contracted
+2027,Perth Bears,Jope Rauqe,,contracted
+2027,Perth Bears,Josh Curran,,contracted
+2027,Perth Bears,Kit Laulilii,,contracted
+2027,Perth Bears,Liam Henry,,contracted
+2027,Perth Bears,Luke Laulilii,,contracted
+2027,Perth Bears,Luke Smith,,contracted
+2027,Perth Bears,Mason Barber,,contracted
+2027,Perth Bears,Mavrik Geyer,,contracted
+2027,Perth Bears,Mikolaj Oledzki,,contracted
+2027,Perth Bears,Morgan Smithies,,contracted
+2027,Perth Bears,Nick Meaney,,contracted
+2027,Perth Bears,Niwhai Puru,,contracted
+2027,Perth Bears,Scott Sorensen,,contracted
+2027,Perth Bears,Sean Russell,,contracted
+2027,Perth Bears,Siosifa Talakai,,contracted
+2027,Perth Bears,Toby Sexton,,contracted
 2027,Perth Bears,Tyran Wishart,,contracted
+2027,Perth Bears,Tyson Smoothy,,contracted
+2027,Perth Bears,Cooper Watters,,development
+2027,Perth Bears,Heath Mason,,development
+2027,Perth Bears,Zac Herdegen,,development
+2027,Rabbitohs,Alex Johnston,,contracted
+2027,Rabbitohs,Ashton Ward,,contracted
+2027,Rabbitohs,Brandon Smith,,contracted
+2027,Rabbitohs,Bronson Garlick,,contracted
+2027,Rabbitohs,Cameron Murray,,contracted
+2027,Rabbitohs,Campbell Graham,,contracted
+2027,Rabbitohs,Cody Walker,,contracted
+2027,Rabbitohs,David Fifita,,contracted
+2027,Rabbitohs,Edward Kosi,,contracted
+2027,Rabbitohs,Elijah Keung,,contracted
+2027,Rabbitohs,Euan Aitken,,contracted
+2027,Rabbitohs,Isaiah Tass,,contracted
+2027,Rabbitohs,Jack Wighton,,contracted
+2027,Rabbitohs,Jamie Humphreys,,contracted
+2027,Rabbitohs,Jayden Sullivan,,contracted
+2027,Rabbitohs,Jonah Glover,,contracted
+2027,Rabbitohs,Jye Gray,,contracted
+2027,Rabbitohs,Lachlan Hubner,,contracted
+2027,Rabbitohs,Latrell Mitchell,,contracted
+2027,Rabbitohs,Latrell Siegwalt,,contracted
+2027,Rabbitohs,Matthew Humphries,,contracted
+2027,Rabbitohs,Payne Haas,,contracted
+2027,Rabbitohs,Peter Mamouzelos,,contracted
+2027,Rabbitohs,Sean Keppie,,contracted
+2027,Rabbitohs,Taane Milne,,contracted
+2027,Rabbitohs,Talanoa Penitani,,contracted
+2027,Rabbitohs,Tallis Duncan,,contracted
+2027,Rabbitohs,Tevita Tatola,,contracted
+2027,Rabbitohs,Tyrone Munro,,contracted
+2027,Rabbitohs,Dayne Jennings,,development
+2027,Rabbitohs,Dean Tauaa,,development
+2027,Rabbitohs,John Radel,,development
+2027,Rabbitohs,Maddax Fui,,development
+2027,Raiders,Ata Mariota,,contracted
+2027,Raiders,Chevy Stewart,,contracted
+2027,Raiders,Coby Black,,contracted
+2027,Raiders,Daine Laurie,,contracted
+2027,Raiders,Ethan Sanders,,contracted
+2027,Raiders,Ethan Strange,,contracted
+2027,Raiders,Hudson Young,,contracted
+2027,Raiders,Jaiyden Hunt,,contracted
+2027,Raiders,Jed Stuart,,contracted
+2027,Raiders,Joe Roddy,,contracted
+2027,Raiders,Joseph Tapine,,contracted
+2027,Raiders,Josiah Pahulu,,contracted
+2027,Raiders,Kaeo Weekes,,contracted
+2027,Raiders,Lipoi Hopoi,,contracted
+2027,Raiders,Malachi Smith,,contracted
+2027,Raiders,Mark Tuialii,,contracted
+2027,Raiders,Matthew Timoko,,contracted
+2027,Raiders,Matty Nicholson,,contracted
+2027,Raiders,Myles Martin,,contracted
+2027,Raiders,Noah Martin,,contracted
+2027,Raiders,Owen Pattie,,contracted
+2027,Raiders,Savelio Tamale,,contracted
+2027,Raiders,Sebastian Kris,,contracted
+2027,Raiders,Simi Sasagi,,contracted
+2027,Raiders,Sione Finau,,contracted
+2027,Raiders,Xavier Savage,,contracted
+2027,Raiders,Zac Hosking,,contracted
+2027,Raiders,Mitchell Brophy,,development
+2027,Roosters,Benaiah Ioelu,,contracted
+2027,Roosters,Billy Smith,,contracted
+2027,Roosters,Blake Steep,,contracted
+2027,Roosters,Braden Uele,,contracted
+2027,Roosters,Cody Ramsey,,contracted
+2027,Roosters,De La Salle Va'a,,contracted
+2027,Roosters,Egan Butcher,,contracted
+2027,Roosters,Hugo Savala,,contracted
+2027,Roosters,James Tedesco,,contracted
+2027,Roosters,Lindsay Collins,,contracted
+2027,Roosters,Nat Butcher,,contracted
+2027,Roosters,Naufahu Whyte,,contracted
+2027,Roosters,Reece Robson,,contracted
+2027,Roosters,Reuben Garrick,,contracted
+2027,Roosters,Rex Bassingthwaighte,,contracted
+2027,Roosters,Robert Toia,,contracted
+2027,Roosters,Salesi Foketi,,contracted
+2027,Roosters,Sam Verrills,,contracted
+2027,Roosters,Sam Walker,,contracted
+2027,Roosters,Siua Wong,,contracted
+2027,Roosters,Taylor Losalu,,contracted
+2027,Roosters,Toby Rodwell,,contracted
+2027,Roosters,Tommy Talau,,contracted
+2027,Roosters,Victor Radley,,contracted
+2027,Sea Eagles,Ashton Large,,contracted
+2027,Sea Eagles,Ben Trbojevic,,contracted
+2027,Sea Eagles,Brandon Wakeham,,contracted
+2027,Sea Eagles,Caleb Navale,,contracted
+2027,Sea Eagles,Clayton Faulalo,,contracted
+2027,Sea Eagles,Corey Waddell,,contracted
+2027,Sea Eagles,Davvy Moale,,contracted
+2027,Sea Eagles,Ethan Bullemor,,contracted
+2027,Sea Eagles,Haumole Olakau'atu,,contracted
+2027,Sea Eagles,Hugo Hart,,contracted
+2027,Sea Eagles,Jackson Shereb,,contracted
+2027,Sea Eagles,Jake Simpkin,,contracted
+2027,Sea Eagles,Jake Trbojevic,,contracted
+2027,Sea Eagles,Jason Saab,,contracted
+2027,Sea Eagles,Joey Walsh,,contracted
+2027,Sea Eagles,Josh Feledy,,contracted
+2027,Sea Eagles,Kayliss Fatialofa,,contracted
+2027,Sea Eagles,Kobe Hetherington,,contracted
+2027,Sea Eagles,Lehi Hopoate,,contracted
+2027,Sea Eagles,Luke Brooks,,contracted
+2027,Sea Eagles,Navren Willett,,contracted
+2027,Sea Eagles,Onitoni Large,,contracted
+2027,Sea Eagles,Simione Laiafi,,contracted
+2027,Sea Eagles,Starford To'a,,contracted
+2027,Sea Eagles,Taniela Paseka,,contracted
+2027,Sea Eagles,Tolutau Koula,,contracted
+2027,Sea Eagles,Tom Trbojevic,,contracted
+2027,Sea Eagles,Toni Mataele,,contracted
+2027,Sharks,Addin Fonua-Blake,,contracted
+2027,Sharks,Billy Burns,,contracted
+2027,Sharks,Blake Hosking,,contracted
+2027,Sharks,Blayke Brailey,,contracted
+2027,Sharks,Brad Fearnley,,contracted
+2027,Sharks,Braydon Trindall,,contracted
+2027,Sharks,Briton Nikora,,contracted
+2027,Sharks,Felix Fa'atili,,contracted
+2027,Sharks,Harrison Hassett,,contracted
+2027,Sharks,Hohepa Puru,,contracted
+2027,Sharks,Jesse Colquhoun,,contracted
+2027,Sharks,KL Iro,,contracted
+2027,Sharks,Leo Jaques,,contracted
+2027,Sharks,Liam Ison,,contracted
+2027,Sharks,Michael Gabrael,,contracted
+2027,Sharks,Nicho Hynes,,contracted
+2027,Sharks,Oregon Kaufusi,,contracted
+2027,Sharks,Owen Trout,,contracted
+2027,Sharks,Riley Jones,,contracted
+2027,Sharks,Riley Pollard,,contracted
+2027,Sharks,Ronaldo Mulitalo,,contracted
+2027,Sharks,Sam Stonestreet,,contracted
+2027,Sharks,Teig Wilton,,contracted
+2027,Sharks,Thomas Dellow,,contracted
+2027,Sharks,Thomas Hazelton,,contracted
+2027,Sharks,Tuku Hau Tapuha,,contracted
+2027,Sharks,William Kennedy,,contracted
+2027,Storm,Adam Pompey,,contracted
+2027,Storm,Alec MacDonald,,contracted
+2027,Storm,Ativalu Lisati,,contracted
+2027,Storm,Bronson Xerri,,contracted
+2027,Storm,Cameron Munster,,contracted
+2027,Storm,Cooper Bai,,contracted
+2027,Storm,Cooper Clarke,,contracted
+2027,Storm,Eliesa Katoa,,contracted
+2027,Storm,Gabriel Satrick,,contracted
+2027,Storm,Harry Grant,,contracted
+2027,Storm,Hayden Watson,,contracted
+2027,Storm,Hugo Peel,,contracted
+2027,Storm,Jack Hetherington,,contracted
+2027,Storm,Jack Howarth,,contracted
+2027,Storm,Jahrome Hughes,,contracted
+2027,Storm,Jai Bowden,,contracted
+2027,Storm,Jamayne Isaako,,contracted
+2027,Storm,Josh King,,contracted
+2027,Storm,Kelma Tuilagi,,contracted
+2027,Storm,Manaia Waitere,,contracted
+2027,Storm,Moses Leo,,contracted
+2027,Storm,Oryn Keeley,,contracted
+2027,Storm,Stanley Huen,,contracted
+2027,Storm,Stefano Utoikamanu,,contracted
+2027,Storm,Sua Fa'alogo,,contracted
+2027,Storm,Trent Loiero,,contracted
+2027,Storm,Trent Toelau,,contracted
+2027,Storm,Xavier Coates,,contracted
+2027,Storm,Preston Conn,,development
+2027,Titans,Adam Christensen,,contracted
+2027,Titans,AJ Brimson,,contracted
+2027,Titans,Arama Hau,,contracted
+2027,Titans,Beau Fermor,,contracted
+2027,Titans,Brock Gray,,contracted
+2027,Titans,Chris Randall,,contracted
+2027,Titans,Dean Ieremia,,contracted
+2027,Titans,Jayden Campbell,,contracted
+2027,Titans,Jaylan De Groot,,contracted
+2027,Titans,Jensen Taumoepeau,,contracted
+2027,Titans,Jojo Fifita,,contracted
+2027,Titans,Josh Patston,,contracted
+2027,Titans,Keano Kini,,contracted
+2027,Titans,Klese Haas,,contracted
+2027,Titans,Kurtis Morrin,,contracted
+2027,Titans,Lachlan Ilias,,contracted
+2027,Titans,Luke Hanson,,contracted
+2027,Titans,Luke Sommerton,,contracted
+2027,Titans,Mawene Hiroti,,contracted
+2027,Titans,Max Feagai,,contracted
+2027,Titans,Moeaki Fotuaika,,contracted
+2027,Titans,Oliver Pascoe,,contracted
+2027,Titans,Siale Faeamani,,contracted
+2027,Titans,Sunny Kama,,contracted
+2027,Titans,Tino Fa'asuamaleaui,,contracted
+2027,Titans,Tony Francis,,contracted
+2027,Titans,Tyler Pereira,,contracted
+2027,Titans,Zane Harrison,,contracted
+2027,Titans,Bodhi Sharpley,,development
+2027,Titans,Fynn Laffranchi,,development
+2027,Titans,Jai Bilish,,development
+2027,Warriors,Ali Leiataua,,contracted
+2027,Warriors,Alofiana Khan-Pereira,,contracted
+2027,Warriors,Chanel Harris-Tavita,,contracted
+2027,Warriors,Charnze Nicoll-Klokstad,,contracted
+2027,Warriors,Dallin Watene-Zelezniak,,contracted
+2027,Warriors,Demitric Vaimauga,,contracted
+2027,Warriors,Eddie Ieremia-Toeava,,contracted
+2027,Warriors,Erin Clark,,contracted
+2027,Warriors,Grant Anderson,,contracted
+2027,Warriors,Haizyn Mellars,,contracted
+2027,Warriors,Jackson Ford,,contracted
+2027,Warriors,Jacob Laban,,contracted
+2027,Warriors,James Fisher-Harris,,contracted
+2027,Warriors,Jason Salalilo,,contracted
+2027,Warriors,Jye Linnane,,contracted
+2027,Warriors,Kurt Capewell,,contracted
+2027,Warriors,Leka Halasima,,contracted
+2027,Warriors,Riley Price,,contracted
+2027,Warriors,Rocco Berry,,contracted
+2027,Warriors,Sam McIntyre,,contracted
+2027,Warriors,Samuel Healey,,contracted
+2027,Warriors,Taine Tuaupiki,,contracted
+2027,Warriors,Tanah Boyd,,contracted
+2027,Warriors,Tanner Stowers-Smith,,contracted
+2027,Warriors,Te Maire Martin,,contracted
+2027,Warriors,Thomas Fletcher,,contracted
+2027,Warriors,Wayde Egan,,contracted
+2027,Warriors,Will Warbrick,,contracted
+2027,Warriors,Bailey Biondi-Odo,,development
+2027,Wests Tigers,Adam Doueihi,,contracted
+2027,Wests Tigers,Alex Seyfarth,,contracted
+2027,Wests Tigers,Alex Twal,,contracted
+2027,Wests Tigers,Apisai Koroisau,,contracted
+2027,Wests Tigers,Ethan Roberts,,contracted
+2027,Wests Tigers,Fonua Pole,,contracted
+2027,Wests Tigers,Heamasi Makasini,,contracted
+2027,Wests Tigers,Jahream Bula,,contracted
+2027,Wests Tigers,Jake Averillo,,contracted
+2027,Wests Tigers,Jared Haywood,,contracted
+2027,Wests Tigers,Javon Andrews,,contracted
+2027,Wests Tigers,Jayden Brailey,,contracted
+2027,Wests Tigers,Jock Madden,,contracted
+2027,Wests Tigers,Josh Addo-Carr,,contracted
+2027,Wests Tigers,Junior Tupou,,contracted
+2027,Wests Tigers,Kai Pearce-Paul,,contracted
+2027,Wests Tigers,Kurt Mann,,contracted
+2027,Wests Tigers,Latu Fainu,,contracted
+2027,Wests Tigers,Patrick Herbert,,contracted
+2027,Wests Tigers,Royce Hunt,,contracted
+2027,Wests Tigers,Samuela Fainu,,contracted
+2027,Wests Tigers,Sione Fainu,,contracted
+2027,Wests Tigers,Solomone Saukuru,,contracted
+2027,Wests Tigers,Sunia Turuva,,contracted
+2027,Wests Tigers,Taylan May,,contracted
+2027,Wests Tigers,Terrell May,,contracted
+2027,Wests Tigers,Tyson Frizell,,contracted
+2027,Wests Tigers,Jack Attard,,development
+2027,Wests Tigers,Siotame Havea,,development
+2027,Wests Tigers,Tino Tavana,,development
